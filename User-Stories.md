@@ -51,14 +51,14 @@ As a MyFace user, I should be able to post a status update so that my friends ca
 ### Story points: 5 
 ### Sub Stories: 
 As a MyFace user, I would like the character limit to be less than 300 characters, giving ample space to allow posts to be concise but not lengthy. 
-# Task Breakdown: 
+### Task Breakdown: 
 * Create button to make a post
 * Create textbox to input post text
 * Apply backend conditions for the user to only be allowed to type 300 characters 
 * Add an error message if post exceeds 300 characters 
 * Create button to publish the post 
 * Add tweet to profile database and feed 
-# Acceptance Test: 
+### Acceptance Test: 
 1. Register a user account for MyFace
 2. Click the textbox labeled “Post a Status”
 3. Enter text into the “Post a Status” textbox 
@@ -82,7 +82,7 @@ As a MyFace user, I would like to be able to add other users’ accounts as frie
 * If the “accept” button is clicked, the two users should become friends and added to the friends table, and the friend request post should display “You became friends with [username]”
 * If the “reject” button is clicked, the friend request post should be deleted.
 
-Acceptance Test:
+### Acceptance Test:
 1. Login to MyFace with two existing accounts
 2. Navigate to the first account’s timeline page, enter a username into the “add a friend” form, and click submit
 3. Navigate to the second account’s timeline page and check for a friend request post from the first account
