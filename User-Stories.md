@@ -65,3 +65,28 @@ As a MyFace user, I would like the character limit to be less than 300 character
 4. Click the submit button to submit the post 
 5. Find the most recent post on a users page at the top of the users feed
 6. Log out of MyFace 
+
+# User Story 4: Add a Friend
+As a MyFace user, I would like to be able to add other users’ accounts as friends to see their timelines
+
+### Priority: High
+### Risk: Medium
+### Core Feature
+### Story Points: 5
+
+### Task Breakdown
+* Create a friends table in the database
+* Create an “add a friend” form on the timeline page with a submit button
+* When a username is entered into the form and the submit button is clicked, a post should be created on the timeline associated with the username
+* The post should print the username of the sender and have an “accept” and “reject” button
+* If the “accept” button is clicked, the two users should become friends and added to the friends table, and the friend request post should display “You became friends with [username]”
+* If the “reject” button is clicked, the friend request post should be deleted.
+
+Acceptance Test:
+1. Login to MyFace with two existing accounts
+2. Navigate to the first account’s timeline page, enter a username into the “add a friend” form, and click submit
+3. Navigate to the second account’s timeline page and check for a friend request post from the first account
+4. If the friend request post exists, click accept
+5. Ensure that a database entry has been added to the friends table with the usernames of both accounts
+
+
