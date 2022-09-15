@@ -26,7 +26,6 @@ After I register for a MyFace account, I would be able to log in and log out.
 ### Risk: Medium
 ### Core Feature
 ### Story Points: 4
-### Sub Stories
 
 ### Task breakdown:
 * Create space for new user to input login information for account
@@ -50,7 +49,8 @@ As a MyFace user, I should be able to post a status update so that my friends ca
 ### Risk: Medium
 ### Core Feature
 ### Story points: 5 
-### Sub Stories: As a MyFace user, I would like the character limit to be less than 300 characters, giving ample space to allow posts to be concise but not lengthy. 
+### Sub Stories: 
+As a MyFace user, I would like the character limit to be less than 300 characters, giving ample space to allow posts to be concise but not lengthy. 
 # Task Breakdown: 
 * Create button to make a post
 * Create textbox to input post text
