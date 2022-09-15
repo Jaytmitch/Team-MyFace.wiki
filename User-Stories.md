@@ -17,9 +17,7 @@ I would like to register for MyFace account with a username and password of my c
 ### Acceptance Test
 1. Navigate to registration page
 2. Enter a username and password into the form and submit
-2. Ensure that a database entry has been added for the account and verify that the username and password is correct
-
-***
+3. Ensure that a database entry has been added for the account and verify that the username and password is correct
 
 # User Story 2: Login and Logout
 After I register for a MyFace account, I would be able to log in and log out.
