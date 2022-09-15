@@ -10,8 +10,8 @@ I would like to create a MyFace account.
 * Create database with a table for user accounts
 * Create registration page
 * Create form with fields for username and password
-** If taken, print "username taken" on the form
-** If not taken, add a new account to the database accounts table using the entered username, and a hash of the password, and redirect user to login page
+* If taken, print "username taken" on the form
+* If not taken, add a new account to the database accounts table using the entered username, and a hash of the password, and redirect user to login page
 
 ### Acceptance Test
 1. Navigate to registration page
