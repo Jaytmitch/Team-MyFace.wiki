@@ -80,7 +80,7 @@ As a MyFace user, I would like to be able to add other users’ accounts as frie
 * When a username is entered into the form and the submit button is clicked, a post should be created on the timeline associated with the username
 * The post should print the username of the sender and have an “accept” and “reject” button
 * If the “accept” button is clicked, the two users should become friends and added to the friends table, and the friend request post should display “You became friends with [username]”
-* If the “reject” button is clicked, the friend request post should be deleted.
+* If the “reject” button is clicked, the friend request post should be deleted
 
 ### Acceptance Test:
 1. Login to MyFace with two existing accounts
