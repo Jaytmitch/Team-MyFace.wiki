@@ -108,3 +108,21 @@ As a MyFace user, I would like the ability to like other users' posts, so my fri
 4. Click the like button located on the same post again
 5. Post like count decrements by one
 6. Log out of MyFace account
+
+# User Story 6: Share a Post
+
+### Priority: Low
+### Risk: High
+### Core Feature
+### Story Points: 2
+
+### Task Breakdown
+* Create button for sharing another user’s post
+* When the share button is clicked, the post should be posted to the sharing user’s timeline
+* The original poster should be marked as the author of the shared post
+
+### Acceptance Test
+1. Navigate to another user’s timeline page
+2. Click the share button on one of the user’s posts
+3. Navigate to your own timeline page
+4. Ensure that the shared post has appeared on your timeline
