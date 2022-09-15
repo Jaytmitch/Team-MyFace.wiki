@@ -1,20 +1,19 @@
 # User Story 1: User Registration
 I would like to register for MyFace account with a username and password of my choosing.
 
-
 ### Priority: High
 ### Risk: High
 ### Core Feature
 ### Story Points: 5
 
-### Task Breakdown
+### Task Breakdown:
 * Create database with a table for user accounts
 * Create registration page
 * Create form with fields for username and password
 * If taken, print "username taken" on the form
 * If not taken, add a new account to the database accounts table using the entered username, and a hash of the password, and redirect user to login page
 
-### Acceptance Test
+### Acceptance Test:
 1. Navigate to registration page
 2. Enter a username and password into the form and submit
 3. Ensure that a database entry has been added for the account and verify that the username and password is correct
@@ -36,6 +35,7 @@ After I register for a MyFace account, I would be able to log in and log out.
 * Login will be accepted if username and password matches
 * Login will be denied and throw an error if the input information doesn't match any set within the database
 * Create logout option for user
+
 ### Acceptance test:
 1. If the user hasn't created an account for the platform, then they will be prompted to create a new account
 2. If the user provides correct login information, then they will be brought to the main menu
@@ -50,6 +50,7 @@ As a MyFace user, I should be able to post a status update so that my friends ca
 ### Core Feature
 ### Story points: 5 
 ### Sub Stories: 
+
 As a MyFace user, I would like the character limit to be less than 300 characters, giving ample space to allow posts to be concise but not lengthy. 
 ### Task Breakdown: 
 * Create button to make a post
@@ -58,6 +59,7 @@ As a MyFace user, I would like the character limit to be less than 300 character
 * Add an error message if post exceeds 300 characters 
 * Create button to publish the post 
 * Add tweet to profile database and feed 
+
 ### Acceptance Test: 
 1. Register a user account for MyFace
 2. Click the textbox labeled “Post a Status”
@@ -74,7 +76,7 @@ As a MyFace user, I would like to be able to add other users’ accounts as frie
 ### Core Feature
 ### Story Points: 5
 
-### Task Breakdown
+### Task Breakdown:
 * Create a friends table in the database
 * Create an “add a friend” form on the timeline page with a submit button
 * When a username is entered into the form and the submit button is clicked, a post should be created on the timeline associated with the username
@@ -91,6 +93,7 @@ As a MyFace user, I would like to be able to add other users’ accounts as frie
 
 # User Story 5: Like a Post
 As a MyFace user, I would like the ability to like other users' posts, so my friends are able to see what I like, and the original poster knows I like what they’re up too. 
+
 ### Priority: High 
 ### Risk: Medium 
 ### Core Feature
@@ -110,18 +113,19 @@ As a MyFace user, I would like the ability to like other users' posts, so my fri
 6. Log out of MyFace account
 
 # User Story 6: Share a Post
+As a MyFace user, I would like to be able to share a friends post. 
 
 ### Priority: Low
 ### Risk: High
 ### Core Feature
 ### Story Points: 2
 
-### Task Breakdown
+### Task Breakdown:
 * Create button for sharing another user’s post
 * When the share button is clicked, the post should be posted to the sharing user’s timeline
 * The original poster should be marked as the author of the shared post
 
-### Acceptance Test
+### Acceptance Test:
 1. Navigate to another user’s timeline page
 2. Click the share button on one of the user’s posts
 3. Navigate to your own timeline page
