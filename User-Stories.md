@@ -42,3 +42,26 @@ After I register for a MyFace account, I would be able to log in and log out.
 2. If the user provides correct login information, then they will be brought to the main menu
 3. If the user provides incorrect login information, then they will be prompted to enter the correct login information, and or create a new account in order to log in
 4. If the user wants to log out of their account, then they will click on the logout button
+
+# User Story 3: Post a Status
+As a MyFace user, I should be able to post a status update so that my friends can see what I am up to. 
+
+### Priority: High
+### Risk: Medium
+### Core Feature
+### Story points: 5 
+### Sub Stories: As a MyFace user, I would like the character limit to be less than 300 characters, giving ample space to allow posts to be concise but not lengthy. 
+# Task Breakdown: 
+* Create button to make a post
+* Create textbox to input post text
+* Apply backend conditions for the user to only be allowed to type 300 characters 
+* Add an error message if post exceeds 300 characters 
+* Create button to publish the post 
+* Add tweet to profile database and feed 
+# Acceptance Test: 
+1. Register a user account for MyFace
+2. Click the textbox labeled “Post a Status”
+3. Enter text into the “Post a Status” textbox 
+4. Click the submit button to submit the post 
+5. Find the most recent post on a users page at the top of the users feed
+6. Log out of MyFace 
