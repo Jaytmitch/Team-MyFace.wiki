@@ -1,10 +1,10 @@
 # User Story 1: User Registration
 I would like to create a MyFace account.
 
-## **Priority: High**
-## **Risk: High**
-## **Core Feature**
-## **Story Points: 5**
+### **Priority: High**
+### **Risk: High**
+### **Core Feature**
+### **Story Points: 5**
 
 **Task Breakdown**
 * Create database with a table for user accounts
