@@ -89,4 +89,22 @@ As a MyFace user, I would like to be able to add other users’ accounts as frie
 4. If the friend request post exists, click accept
 5. Ensure that a database entry has been added to the friends table with the usernames of both accounts
 
+# User Story 5: Like a Post
+As a MyFace user, I would like the ability to like other users' posts, so my friends are able to see what I like, and the original poster knows I like what they’re up too. 
+### Priority: High 
+### Risk: Medium 
+### Core Feature
+### Story Points: 4
 
+### Task Breakdown:
+* Create button for liking a post 
+* Create a limitation where clicking the like button increments the like counter by one, but clicking again decrements the like counter by one. 
+* Notifies other users within the feed when I like a post. 
+
+### Acceptance Test:
+1. Login to MyFace account 
+2. Click the like button located on a post within the feed
+3. Post like count increments by one
+4. Click the like button located on the same post again
+5. Post like count decrements by one
+6. Log out of MyFace account
