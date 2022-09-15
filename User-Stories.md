@@ -1,8 +1,5 @@
 # User Story 1: User Registration
-I would like to create a MyFace account.
-
-
-***
+I would like to register for MyFace account with a username and password of my choosing.
 
 
 ### Priority: High
