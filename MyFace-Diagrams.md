@@ -1,0 +1,1 @@
+This wiki section contains class and sequence diagrams for the MyFace project. 
