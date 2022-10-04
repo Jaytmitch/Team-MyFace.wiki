@@ -10,4 +10,9 @@ Tuesday, September 6th, 2022 - 4:30-5:00PM.
 
 Tuesday, September 13th, 2022 - 7:30-8:40PM.  
 - Reviewed SRS document.  
-- Finished SRS document.  
+- Finished SRS document. 
+
+Tuesday, September 27th, 2022 - 5:30-6:30PM.  
+- Discussed sprint 2 objectives.  
+- Assigned roles for sprint 2.  
+- Began installing django and getting the base project ready.   
