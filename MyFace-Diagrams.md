@@ -15,4 +15,7 @@ This wiki section contains class and sequence diagrams for the MyFace project.
 # Add Friend
 ![AddFriend](https://user-images.githubusercontent.com/112009767/194123180-2a96ae75-47e0-4cfc-8b2a-b7323d0ba6e9.jpg)
 
+# Like post 
+![Untitled Diagram](https://user-images.githubusercontent.com/112009767/194130002-c45251b4-7e17-4b8f-a2c3-b26a544ce500.jpg)
+
 
