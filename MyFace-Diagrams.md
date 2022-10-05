@@ -11,3 +11,10 @@ This wiki section contains class and sequence diagrams for the MyFace project.
 ![PostStatusSequence](https://user-images.githubusercontent.com/108474519/193955138-04aa3ec7-ee0c-41ff-a43a-28dca5e06406.jpg)
 
 
+# Login request Sequence Diagram
+![Group8_SequenceDiagram_Friend request](https://user-images.githubusercontent.com/112009767/194123114-8b2995e0-a807-4918-b6ae-78ead354e12f.jpg)
+
+# Add Friend
+![AddFriend](https://user-images.githubusercontent.com/112009767/194123180-2a96ae75-47e0-4cfc-8b2a-b7323d0ba6e9.jpg)
+
+
