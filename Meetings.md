@@ -15,4 +15,16 @@ Tuesday, September 13th, 2022 - 7:30-8:40PM.
 Tuesday, September 27th, 2022 - 5:30-6:30PM.  
 - Discussed sprint 2 objectives.  
 - Assigned roles for sprint 2.  
-- Began installing django and getting the base project ready.   
+- Began installing django and getting the base project ready.  
+- Began implementation of MyFace login and register system. 
+
+Wednesday, September 28th - 2:00-4:00PM. 
+- Began working on class and sequence diagrams.  
+- Began implementation of MyFace post and post edit system.  
+- Began implementation of MyFace user search system. 
+
+Tuesday, October 4th, 2022 - 5:30-8:00PM.  
+- Reviewed and tested the implementation of MyFace login and register system.  
+- Reviewed and tested the implementation of MyFace post and post edit system. 
+- Reviewed and tested the implementation of MyFace user search system. 
+- Completed all sequence and class diagrams.  
