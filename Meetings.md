@@ -28,3 +28,24 @@ Tuesday, October 4th, 2022 - 5:30-8:00PM.
 - Reviewed and tested the implementation of MyFace post and post edit system. 
 - Reviewed and tested the implementation of MyFace user search system. 
 - Completed all sequence and class diagrams.  
+
+Wednesday, October 12th, 2022 - 2:00-4:30PM.  
+- Reviewed requirements for sprint 3 features.  
+- Began working on test plan document.  
+- Began implementation of MyFace comment system.  
+- Began implementation of MyFace share post system.  
+
+Friday, October 21st, 2022 - 6:30-8:00PM.  
+- Reviewed requirements for testing.  
+- Began testing. 
+- Began implementation of MyFace like a post system.  
+- Began implementation of MyFace add a friend system.  
+- Began implementation of MyFace remove a friend system.  
+
+Saturday, October 29th, 2022 - 6:30-8:30PM.  
+- Reviewed and tested the implementation of MyFace comment system.  
+- Reviewed and tested the implementation of MyFace share post system. 
+- Reviewed and tested the implementation of MyFace like a post system. 
+- Reviewed and tested the implementation of MyFace add a friend system. 
+- Reviewed and continued the implementation of MyFace remove a friend system.  
+- Completed test plan document,  
